@@ -1,0 +1,4 @@
+interface:
+  display_name: "素材卡片提取"
+  short_description: "把每日输入加工成可直接复用的中文写作素材卡片"
+  default_prompt: "使用 $material-card-extractor 把我粘贴的内容整理成可复用的素材卡片。"
